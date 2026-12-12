@@ -1,0 +1,36 @@
+# Nishant
+
+> Nishant Dahal is a CS student building websites and apps with PHP, MySQL, JavaScript and React. This is the personal portfolio of Nishant.
+
+## About
+
+Nishant is a computer science student who builds practical web applications. The portfolio presents coursework projects and personal web projects, built with a focus on useful functionality and clear interfaces.
+
+## Skills
+
+- PHP and MySQL
+- HTML and CSS
+- JavaScript and React
+- Python
+- Git and GitHub
+- XAMPP for local development
+
+## Projects
+
+### CampusFind
+
+A lost-and-found website for a single campus. Students post lost or found items with a photo, admins approve listings before they appear in search, and found items can be claimed by describing proof such as serial numbers, marks, and contents.
+
+### Futsal Booking System
+
+A booking platform for futsal venues with client, owner, and admin roles. Clients can browse courts and reserve time slots, while owners manage venues and bookings from a single dashboard.
+
+### Classroom Management System
+
+A classroom management system in the browser for attendance, grades, homework, announcements, and student profiles.
+
+## Contact
+
+- Email: contact@nishantdahal.com.np
+- GitHub: https://github.com/nishant007-afk
+- Portfolio: https://nishantdahal.com.np/
